@@ -1,6 +1,6 @@
 # NXP Holding Cabinet: System Requirements Specification (SyRS)
 
-Version 0.2 (draft) | December 30, 2026 | Owner: Bob Taylor
+Version 0.3 (draft) | December 30, 2026 | Owner: Bob Taylor
 
 ## 1. Introduction
 
@@ -79,10 +79,11 @@ TBD
 |---|---|---|---|
 | 3.4.1.1 | The system shall connect to an onsite managed switch through a wired Ethernet port. | Mandatory | Network administrator |
 | 3.4.1.2 | The system shall obtain its Internet Protocol (IP) address by TBD method. | Mandatory | Network administrator |
-| 3.4.1.3 | The system shall answer a ping from a device on the same LAN within TBD milliseconds. | Mandatory | Service technician |
+| 3.4.1.3 | The system shall answer a ping from a device on the same LAN within 100 milliseconds. | Mandatory | Service technician |
 | 3.4.1.4 | The system shall send cabinet status data over the LAN every TBD seconds. | Mandatory | Phase 1 goal |
 | 3.4.1.5 | The system shall send cabinet status data to the cloud service through the Ethernet connection using TBD protocol. | Mandatory | IoT connectivity |
 | 3.4.1.6 | The system shall resume LAN communication within TBD seconds after a disconnected Ethernet cable is reconnected. | Mandatory | Service technician |
+3.4.1.7 (new): "The system shall receive the cloud service's acknowledgment of a status message within 2 seconds of sending the message."
 
 #### 3.4.2 CAN bus (Phase 2)
 | ID | Requirement | Rank | Source |
@@ -169,3 +170,4 @@ Test result of every requirement in this version: Not run.
 |---|---|---|
 | 0.1 | December 30, 2026 | First draft |
 | 0.2 | December 30, 2026 | Removed the separate M2M interface because it duplicated the CAN bus. Selected FreeRTOS. |
+| 0.3 | December 30, 2026 | Added time requirements
