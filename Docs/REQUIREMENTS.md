@@ -83,7 +83,7 @@ TBD
 | 3.4.1.4 | The system shall send cabinet status data over the LAN every TBD seconds. | Mandatory | Phase 1 goal |
 | 3.4.1.5 | The system shall send cabinet status data to the cloud service through the Ethernet connection using TBD protocol. | Mandatory | IoT connectivity |
 | 3.4.1.6 | The system shall resume LAN communication within TBD seconds after a disconnected Ethernet cable is reconnected. | Mandatory | Service technician |
-3.4.1.7 (new): "The system shall receive the cloud service's acknowledgment of a status message within 2 seconds of sending the message."
+| 3.4.1.7 | The system shall receive the cloud service's acknowledgment of a status message within 2 seconds of sending the message. | Mandatory | IoT connectivity |
 
 #### 3.4.2 CAN bus (Phase 2)
 | ID | Requirement | Rank | Source |
@@ -126,7 +126,11 @@ TBD
 
 ## 4. Verification
 
-Test result of every requirement in this version: Not run.
+Test results in this version: Not run, except as listed here.
+
+| ID | Date | Result |
+|---|---|---|
+| 3.4.1.3 | December 30, 2026 | Pass. 4 of 4 pings answered in 0.92 to 2.30 milliseconds, from one laptop on the same LAN. |
 
 | ID | Acceptance test |
 |---|---|
@@ -138,6 +142,7 @@ Test result of every requirement in this version: Not run.
 | 3.4.1.4 | Capture the messages in Wireshark. Confirm the interval and that no numbered message is missing. |
 | 3.4.1.5 | TBD |
 | 3.4.1.6 | Unplug the cable, reconnect it, and measure the time to the first message in Wireshark. |
+| 3.4.1.7 | Send a status message to the cloud service. Measure the time from sending the message to receiving the acknowledgment. |
 | 3.4.2.1 to 3.4.2.3 | TBD |
 | 3.6.1 to 3.6.3 | Inspect the hardware and the source code. |
 | 3.6.4 | TBD |
@@ -170,4 +175,4 @@ Test result of every requirement in this version: Not run.
 |---|---|---|
 | 0.1 | December 30, 2026 | First draft |
 | 0.2 | December 30, 2026 | Removed the separate M2M interface because it duplicated the CAN bus. Selected FreeRTOS. |
-| 0.3 | December 30, 2026 | Added time requirements
+| 0.3 | December 30, 2026 | Set the ping time limit to 100 milliseconds. Added the 2-second cloud acknowledgment requirement. Recorded the first ping test result. |
