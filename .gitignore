@@ -1,0 +1,11 @@
+# NXP software kit (link to the local copy)
+/__repo__
+
+# Build output
+/debug/
+/release/
+/build/
+
+# Local VS Code settings
+/.vscode/
+*.code-workspace
