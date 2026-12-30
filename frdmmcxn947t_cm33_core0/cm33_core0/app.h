@@ -25,10 +25,10 @@
 #define configIP_ADDR1 168
 #endif
 #ifndef configIP_ADDR2
-#define configIP_ADDR2 0
+#define configIP_ADDR2 1
 #endif
 #ifndef configIP_ADDR3
-#define configIP_ADDR3 102
+#define configIP_ADDR3 251
 #endif
 
 /* Netmask configuration. */
@@ -53,10 +53,10 @@
 #define configGW_ADDR1 168
 #endif
 #ifndef configGW_ADDR2
-#define configGW_ADDR2 0
+#define configGW_ADDR2 1
 #endif
 #ifndef configGW_ADDR3
-#define configGW_ADDR3 100
+#define configGW_ADDR3 1
 #endif
 
 /* Ethernet configuration. */
